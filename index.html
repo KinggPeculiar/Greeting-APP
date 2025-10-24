@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greeting App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Greeting App</h2>
+    <input type="text" id="name" placeholder="Enter your name" />
+    
+    <select id="time">
+      <option value="">-- Select time of day --</option>
+      <option value="morning">Morning</option>
+      <option value="afternoon">Afternoon</option>
+      <option value="evening">Evening</option>
+    </select>
+    
+    <button onclick="greet()">Get Greeting</button>
+    
+    <p id="greeting"></p>
+  </div> 
+  <script src="script.js"></script>
+</body>
+</html>
